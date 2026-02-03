@@ -1,0 +1,12 @@
+{
+  "version": "38.0.1",
+  "testCases": {
+    "ApiGatewayLoadBalancedFargateServiceInteg/DefaultTest": {
+      "stacks": [
+        "ApiGatewayLoadBalancedFargateServiceStack"
+      ],
+      "assertionStack": "ApiGatewayLoadBalancedFargateServiceInteg/DefaultTest/DeployAssert",
+      "assertionStackName": "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477"
+    }
+  }
+}

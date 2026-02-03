@@ -1,0 +1,353 @@
+{
+  "version": "38.0.1",
+  "artifacts": {
+    "ApiGatewayLoadBalancedFargateServiceStack.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "ApiGatewayLoadBalancedFargateServiceStack.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "ApiGatewayLoadBalancedFargateServiceStack": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://unknown-account/unknown-region",
+      "properties": {
+        "templateFile": "ApiGatewayLoadBalancedFargateServiceStack.template.json",
+        "terminationProtection": false,
+        "validateOnSynth": false,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/f5466948b0a0ca832363acf976d19a60a9a99ceb695af69dbd27a0183d5218bf.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "ApiGatewayLoadBalancedFargateServiceStack.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-lookup-role-${AWS::AccountId}-${AWS::Region}",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "ApiGatewayLoadBalancedFargateServiceStack.assets"
+      ],
+      "metadata": {
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "Vpc8378EB38"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet1/Subnet": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet1Subnet5C2D37C4"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet1/RouteTable": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet1RouteTable6C95E38E"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet1/RouteTableAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet1RouteTableAssociation97140677"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet1/DefaultRoute": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet1DefaultRoute3DA9E72A"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet1/EIP": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet1EIPD7E02669"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet1/NATGateway": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet1NATGateway4D7517AA"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet2/Subnet": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet2Subnet691E08A3"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet2/RouteTable": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet2RouteTable94F7E489"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet2/RouteTableAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet2RouteTableAssociationDD5762D8"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PublicSubnet2/DefaultRoute": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPublicSubnet2DefaultRoute97F91067"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet1/Subnet": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet1Subnet536B997A"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet1/RouteTable": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet1RouteTableB2C5B500"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet1/RouteTableAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet1RouteTableAssociation70C59FA6"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet1/DefaultRoute": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet1DefaultRouteBE02A9ED"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet2/Subnet": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet2Subnet3788AAA1"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet2/RouteTable": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet2RouteTableA678073B"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet2/RouteTableAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet2RouteTableAssociationA89CAD56"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/PrivateSubnet2/DefaultRoute": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcPrivateSubnet2DefaultRoute060D2087"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/IGW": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcIGWD7BA715C"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/VPCGW": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcVPCGWBF912B6E"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Vpc/RestrictDefaultSecurityGroupCustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "VpcRestrictDefaultSecurityGroupCustomResourceC73DA2BE"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/LatestNodeRuntimeMap": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LatestNodeRuntimeMap"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Custom::VpcRestrictDefaultSGCustomResourceProvider": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+            "data": true
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Custom::VpcRestrictDefaultSGCustomResourceProvider/Role": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomVpcRestrictDefaultSGCustomResourceProviderRole26592FE0"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Custom::VpcRestrictDefaultSGCustomResourceProvider/Handler": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomVpcRestrictDefaultSGCustomResourceProviderHandlerDC833E5E"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Cluster/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ClusterEB0386A7"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/TaskDefinition/TaskRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "TaskDefinitionTaskRoleFD40A61D"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/TaskDefinition/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "TaskDefinitionB36D86D9"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/Namespace/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceNamespaceCFC1325A"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/DiscoveryService/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceDiscoveryServiceB55BCD7F"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/FargateService/Service": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceFargateServiceA8461C4D"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/FargateService/SecurityGroup/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceFargateServiceSecurityGroupD077A366"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/FargateService/SecurityGroup/from ApiGatewayLoadBalancedFargateServiceStackServiceVpcLinkSecurityGroupB1936345:80": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceFargateServiceSecurityGroupfromApiGatewayLoadBalancedFargateServiceStackServiceVpcLinkSecurityGroupB1936345806016B741"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/VpcLinkSecurityGroup/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceVpcLinkSecurityGroup7D2A3119"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/VpcLink/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceVpcLink9EEAE706"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/HttpApi/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceHttpApiBF40F297"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/HttpApi/DefaultRoute/ServiceDiscoveryIntegration/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceHttpApiDefaultRouteServiceDiscoveryIntegration149DFA08"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/HttpApi/DefaultRoute/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceHttpApiDefaultRouteAA741FA1"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/HttpApi/DefaultStage/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceHttpApiDefaultStage086A986F"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/Service/ApiEndpoint": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceApiEndpointC0AA9658"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceStack/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "ApiGatewayLoadBalancedFargateServiceStack"
+    },
+    "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://unknown-account/unknown-region",
+      "properties": {
+        "templateFile": "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477.template.json",
+        "terminationProtection": false,
+        "validateOnSynth": false,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/21fbb51d7b23f6a6c262b46a9caee79d744a3ac019fd45422d988b96d44b2a22.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-lookup-role-${AWS::AccountId}-${AWS::Region}",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "ApiGatewayLoadBalancedFargateServiceIntegDefaultTestDeployAssert07B7F477.assets"
+      ],
+      "metadata": {
+        "/ApiGatewayLoadBalancedFargateServiceInteg/DefaultTest/DeployAssert/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/ApiGatewayLoadBalancedFargateServiceInteg/DefaultTest/DeployAssert/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "ApiGatewayLoadBalancedFargateServiceInteg/DefaultTest/DeployAssert"
+    },
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    }
+  }
+}
